@@ -32,9 +32,9 @@
 		"composer/installers": "^2.3"
 	},
 	"require-dev": {
-		"pronamic/wp-coding-standards": "^2.5",
 		"rector/rector": "^2.3",
 		"roots/wordpress-no-content": "^6.9",
+		"solvebeam/wp-coding-standards": "^2.0.1",
 		"wp-cli/dist-archive-command": "*",
 		"wp-cli/wp-cli-bundle": "*"
 	},

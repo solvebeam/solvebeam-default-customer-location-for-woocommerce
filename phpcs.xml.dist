@@ -9,7 +9,10 @@
 	<exclude-pattern type="relative">^packages/*</exclude-pattern>
 	<exclude-pattern type="relative">^vendor/*</exclude-pattern>
 
-	<rule ref="PronamicWP">
+	<config name="minimum_wp_version" value="6.2"/>
+	<config name="testVersion" value="8.3-"/>
+
+	<rule ref="SolveBeamWP">
 		<exclude name="WordPress.DB.DirectDatabaseQuery.DirectQuery" />
 		<exclude name="WordPress.DB.DirectDatabaseQuery.NoCaching" />
 		<exclude name="WordPress.DB.DirectDatabaseQuery.SchemaChange" />
